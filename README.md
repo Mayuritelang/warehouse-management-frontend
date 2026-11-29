@@ -50,7 +50,7 @@ Backend APIs enforce permissions independently of frontend visibility.
 ### 1. Clone the repository
 
 ```bash
-git clone <FRONTEND_REPOSITORY_URL>
+git clone https://github.com/Mayuritelang/warehouse-management-frontend.git
 cd warehouse-management-frontend
 ```
 
