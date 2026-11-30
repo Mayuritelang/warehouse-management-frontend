@@ -6,6 +6,11 @@ The Warehouse Management System frontend is built using React, TypeScript, and T
 
 The interface displays features according to the logged-in user's role.
 
+## Live Application
+
+- **Frontend:** https://warehouse-management-frontend-lake.vercel.app/
+- **Backend API:** https://mayuritelang.pythonanywhere.com/api/
+
 ## Technology Stack
 
 - React
@@ -60,7 +65,25 @@ cd warehouse-management-frontend
 npm install
 ```
 
-### 3. Start the frontend development server
+### 3. Configure the backend API URL
+
+Create a `.env.local` file in the frontend root directory.
+
+For local development:
+
+```env
+VITE_API_BASE_URL=http://127.0.0.1:8000/api
+```
+
+For production deployment, use:
+
+```env
+VITE_API_BASE_URL=https://mayuritelang.pythonanywhere.com/api
+```
+
+The frontend uses this environment variable to communicate with the Django REST Framework backend.
+
+### 4. Start the frontend development server
 
 ```bash
 npm run dev
@@ -68,17 +91,19 @@ npm run dev
 
 Frontend URL: `http://localhost:5173/`
 
-Make sure the backend is running at `http://127.0.0.1:8000/` for login and dashboard API functionality.
+Make sure the backend is running and accessible.
 
 ## Demo Accounts
 
-| Role | Username | Password |
-|---|---|---|
-| Admin | warehouse_admin | AdminDemo@2026! |
-| Auditor | warehouse_auditor | AuditorDemo@2026! |
-| Technician | warehouse_technician | TechnicianDemo@2026! |
+The hosted application provides the following demo accounts:
 
-These credentials are intended for demonstration purposes.
+| Role | Username |
+|---|---|
+| Admin | demo_admin |
+| Auditor | demo_auditor |
+| Technician | demo_technician |
+
+Demo passwords are provided separately for evaluation.
 
 ## Production Build
 
@@ -126,6 +151,14 @@ warehouse-management-frontend/
 ├── package.json
 └── README.md
 ```
+
+## Additional Documentation
+
+The backend repository contains the following project documentation:
+
+- [System Design – DESIGN.md](https://github.com/Mayuritelang/warehouse-management-backend/blob/main/DESIGN.md)
+- [AI Usage – AI_USAGE.md](https://github.com/Mayuritelang/warehouse-management-backend/blob/main/AI_USAGE.md)
+- [Backend and API Setup Instructions](https://github.com/Mayuritelang/warehouse-management-backend/blob/main/README.md)
 
 ## Notes
 
